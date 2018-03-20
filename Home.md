@@ -12,4 +12,4 @@ Built for the management and record keeping of Mono County's Search & Rescue Tea
 
 - Please only use DateTime.UtcNow as there's a difference between your local developer timezone, the azure production timezone, and whatever other magical Azure movements. 
 
-- For creation of [data transfer objects (view model, pocos, etc) ](https://en.wikipedia.org/wiki/Data_transfer_object) , please place the creation of those into the model's constructor. Please do not place it in the controller or (aghast!) data model.
+- For creation of [data transfer objects (view model, pocos, etc) ](https://en.wikipedia.org/wiki/Data_transfer_object) , please place the creation of those into the model's constructor. Please do not place it in the controller or (aghast!) data model. An example is [Models.Membership.MemberSummaryItem](https://github.com/radpin/MonoSAR/blob/master/MonoSAR/Models/Membership/MemberSummaryItem.cs).
