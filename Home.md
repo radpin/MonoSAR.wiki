@@ -21,3 +21,6 @@ Built for the management and record keeping of Mono County's Search & Rescue Tea
 
 - Regarding the object model, models for mvc, ef models, and dto's: looking at members, [Models.DB.Member](https://github.com/radpin/MonoSAR/blob/master/MonoSAR/Models/DB/Member.cs) is the EF class. It can be transformed into the [MemberSummaryItem](https://github.com/radpin/MonoSAR/blob/master/MonoSAR/Models/Membership/MemberSummaryItem.cs) which is designed for MVC binding and has a lot of properties. Leaner and meaner is the [MemberStubItem](https://github.com/radpin/MonoSAR/blob/master/MonoSAR/Models/Membership/MemberStubItem.cs), which is for drop down binding and has a person's name and their ID. 
 
+### Third Party Integrations
+
+This currently uses [Twilio](https://www.twilio.com/) for phone/sms, and [SendGrid](https://app.sendgrid.com/) for email.
